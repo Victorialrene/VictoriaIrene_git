@@ -23,7 +23,7 @@
 [CmdletBinding()]
 param(
     [string]$ClasspathFile,
-    [string]$Version = '1.0.0',
+    [string]$Version = '1.0.1',
     [string]$JdkHome = 'C:\Program Files\Java\jdk-21.0.12.1'
 )
 

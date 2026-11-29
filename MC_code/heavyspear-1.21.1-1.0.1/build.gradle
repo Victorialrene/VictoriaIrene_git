@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'com.heavyspear'
-version = '1.0.0'
+version = '1.0.1'
 
 base {
     archivesName = 'heavyspear-1.21.1'

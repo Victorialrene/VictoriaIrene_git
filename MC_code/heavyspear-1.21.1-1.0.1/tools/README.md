@@ -1,6 +1,6 @@
 # tools/
 
-构建辅助文件，不是模组运行所需内容。运行模组只需要 `build/libs/heavyspear-1.21.1-1.0.0.jar`。
+构建辅助文件，不是模组运行所需内容。运行模组只需要 `build/libs/heavyspear-1.21.1-1.0.1.jar`。
 
 | 文件 | 作用 |
 | --- | --- |
@@ -17,14 +17,14 @@
 gradlew.bat build
 ```
 
-产物同样是 `build/libs/heavyspear-1.21.1-1.0.0.jar`。
+产物同样是 `build/libs/heavyspear-1.21.1-1.0.1.jar`。
 
 ## 备用方式：离线 javac
 
 本仓库的成品 jar 是在**离线**环境下用这条路径产出的：
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File tools\build-offline.ps1 -Version 1.0.0
+powershell -ExecutionPolicy Bypass -File tools\build-offline.ps1 -Version 1.0.1
 ```
 
 脚本做四件事：
@@ -32,7 +32,7 @@ powershell -ExecutionPolicy Bypass -File tools\build-offline.ps1 -Version 1.0.0
 1. `javac` 编译 `src/main/java` → `build/classes`；
 2. 把 `src/main/resources` 拷到 `build/staging`，把 TOML 里的 `${version}` 换成实际版本；
 3. 写 `MANIFEST.MF`；
-4. 用 JDK 的 `jar` 打包 → `build/libs/heavyspear-1.21.1-1.0.0.jar`。
+4. 用 JDK 的 `jar` 打包 → `build/libs/heavyspear-1.21.1-1.0.1.jar`。
 
 ### 踩坑记录
 

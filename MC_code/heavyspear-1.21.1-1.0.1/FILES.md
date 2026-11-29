@@ -1,4 +1,4 @@
-# Heavy Spear 1.0.0 完整文件清单
+# Heavy Spear 1.0.1 完整文件清单
 
 本清单对应交付的 **完整源码包** + **已编译成品 jar**。  
 源码包包含所有未打包的 `.java`、`.json`、`.png`、Gradle 配置、构建脚本和说明文档。
@@ -19,7 +19,7 @@
 | `LICENSE` | MIT 许可证 |
 | `.gitignore` | 构建产物 / 本机依赖忽略规则 |
 | `SHA256SUMS.txt` | 成品 jar 的 SHA-256 校验值 |
-| `build/libs/heavyspear-1.21.1-1.0.0.jar` | 可直接安装的成品模组 |
+| `build/libs/heavyspear-1.21.1-1.0.1.jar` | 可直接安装的成品模组 |
 
 ## Java 源码
 
@@ -42,8 +42,8 @@
 | `icon.png` | 128×128 模组图标（灰色重矛） |
 | `assets/heavyspear/lang/en_us.json` | 英文名称与 tooltip |
 | `assets/heavyspear/lang/zh_cn.json` | 中文名称“重矛”与 tooltip |
-| `assets/heavyspear/models/item/heavy_spear.json` | 物品模型：手持长矛姿态 + 物品栏旋转 |
-| `assets/heavyspear/textures/item/heavy_spear.png` | 32×32 灰钢重矛贴图 |
+| `assets/heavyspear/models/item/heavy_spear.json` | 原版 `item/handheld` 模型，不再做旋转/放大，整体更短 |
+| `assets/heavyspear/textures/item/heavy_spear.png` | 16×16 灰钢重矛贴图（原版物品栏长矛轮廓） |
 
 ## 数据包
 
@@ -92,8 +92,8 @@
 
 以下目录是构建缓存，不属于源码，也不在源码包内：
 
-- `build/classes/`
-- `build/staging/`
-- `build/tmp/`
-- `.gradle/`
+- `build/classes/`（已删除）
+- `build/staging/`（已删除）
+- `build/tmp/`（已删除）
+- `.gradle/`（已删除）
 - `testserver/`（曾用于尝试安装测试服务端，已删除）

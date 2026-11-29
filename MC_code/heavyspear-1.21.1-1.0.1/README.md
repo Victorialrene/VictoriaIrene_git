@@ -9,38 +9,22 @@
 
 ---
 
-## 0. 先说结论
-
-可以，而且已经做成一个独立模组：
-
-- 新增武器 **重矛**（`heavyspear:heavy_spear`）。
-- 保留 VanillaBackport 长矛的 **4.5 格攻击距离、蓄力突刺、`lunge`（突刺）附魔**。
-- 同时接受重锤的 **密度（Density）、破甲（Breach）、风爆（Wind Burst）**，并保留重锤的 **落地猛击**、范围击退、落地伤害加成。
-- 贴图是把原版长矛重绘成重锤的灰钢色；物品栏与手持都有模型。
-- 合成：**重锤核心 + 下界合金长矛**，不消耗重锤本身。
-- 只有数据包 + 一个 Java 物品类，没有 Mixin，不替换原版/其它模组的类。
-
-> 本模组针对的是你整合包里 **VanillaBackport 1.2.x** 提供的长矛与 `minecraft:lunge` 附魔。  
-> 如果你说的“长矛”其实是另一个模组的物品，兼容方式见 [§7](#7-如果长矛来自另一个-mod)。
-
----
-
 ## 1. 版本要求
 
 | 项目 | 要求 |
 | --- | --- |
 | Minecraft | **1.21.1** |
-| 加载器 | **NeoForge 21.1.x**（构建/测试基线 21.1.249；你整合包是 21.1.262，兼容） |
+| 加载器 | **NeoForge 21.1.x** |
 | Java | **21** |
 | 前置模组 | **VanillaBackport 1.2.2 – 1.2.x**（提供 `minecraft:spears`、`netherite_spear`、`lunge`） |
-| 前置模组的前置 | VanillaBackport 自己要求 **Platform 1.4+**；你的整合包已经包含 |
+| 前置模组的前置 | VanillaBackport 要求 **Platform 1.4+**； |
 | 环境 | 客户端 + 服务端都可安装；纯服务端也能正常注册物品与附魔 |
 
 ---
 
 ## 2. 安装
 
-1. 把 `heavyspear-1.21.1-1.0.0.jar` 放进 `mods/`。
+1. 把 `heavyspear-1.21.1-1.0.1.jar` 放进 `mods/`。
 2. 确认 `mods/` 里已经有 `VanillaBackport-neoforge-1.2.21.1-1.2.2.jar` 和 `Platform-neoforge-1.21.1-1.4.2.jar`。
 3. 启动游戏。物品会出现在 **创造模式 → 战斗** 标签页，也可以直接 `/give @s heavyspear:heavy_spear`。
 4. 首次进入世界后，JEI/REI 里能看到合成配方；拿到重锤核心时会解锁配方。
@@ -141,7 +125,7 @@ com.heavyspear
 - 配方使用 `minecraft:netherite_spear`；
 - 附魔标签使用 `minecraft:lunge_enchantable`。
 
-如果你实际用的是另一个长矛 Mod（例如只有 `cnb:cactem_spear` 那种），需要改两处：
+如果你实际用的是另一个长矛 Mod（例如只有 `cnb:cactem_spear` 那种），需要改三处：
 
 1. `build.gradle` 的 `compileOnly` 换成那个 Mod 的 jar；
 2. `HeavySpearItem` 的父类换成那个 Mod 的长矛类（或改为自己实现长矛组件）；
@@ -167,7 +151,7 @@ libs/VanillaBackport-neoforge-1.2.21.1-1.2.2.jar
 gradlew.bat build
 ```
 
-产物：`build/libs/heavyspear-1.21.1-1.0.0.jar`。  
+产物：`build/libs/heavyspear-1.21.1-1.0.1.jar`。  
 如果 jar 放在别处，也可以：
 
 ```bat
@@ -177,7 +161,7 @@ gradlew.bat build -PvanillabackportJar="D:\path\to\VanillaBackport-neoforge-1.2.
 ### 方式 B：离线 javac（本机已验证）
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File tools\build-offline.ps1 -Version 1.0.0
+powershell -ExecutionPolicy Bypass -File tools\build-offline.ps1 -Version 1.0.1
 ```
 
 `tools/classpath.txt` 是**本机**的编译类路径（NeoForge 21.1.249 + VanillaBackport）；换机器需要重新生成，详见 `tools/README.md`。  
@@ -185,7 +169,7 @@ powershell -ExecutionPolicy Bypass -File tools\build-offline.ps1 -Version 1.0.0
 
 ### 方式 C：直接使用成品
 
-`build/libs/heavyspear-1.21.1-1.0.0.jar` 就是已经编译好的模组，复制到 `mods/` 即可。
+`build/libs/heavyspear-1.21.1-1.0.1.jar` 就是已经编译好的模组，复制到 `mods/` 即可。
 
 ---
 

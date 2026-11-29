@@ -1,6 +1,10 @@
 """Generate the Heavy Spear textures and mod icon from VanillaBackport's
 netherite spear sprite.
 
+The 16x16 inventory sprite is used instead of the 32x32 in-hand sprite: that
+keeps the vanilla spear's shorter, chunkier silhouette and avoids the very long
+thin look of the in-hand art when the item is shown in the inventory.
+
 The source jar is not redistributed with this mod. Put
 VanillaBackport-neoforge-1.2.21.1-1.2.2.jar in ../libs/ (or edit SRC_JAR)
 before running this script.
@@ -43,7 +47,7 @@ STEEL = [
 
 def load_sprite() -> Image.Image:
     with zipfile.ZipFile(SRC_JAR) as jar:
-        data = jar.read("assets/minecraft/textures/item/netherite_spear_in_hand.png")
+        data = jar.read("assets/minecraft/textures/item/netherite_spear.png")
     return Image.open(io.BytesIO(data)).convert("RGBA")
 
 
@@ -109,7 +113,7 @@ def make_icon(sprite: Image.Image) -> Image.Image:
     glow = glow.filter(ImageFilter.GaussianBlur(14))
     icon = Image.alpha_composite(icon, glow)
 
-    # Scale the 32x32 sprite 3x and center it.
+    # Scale the 16x16 sprite 6x (96x96) and center it.
     big = sprite.resize((96, 96), Image.Resampling.NEAREST)
     shadow = Image.new("RGBA", big.size, (0, 0, 0, 0))
     shadow.putalpha(big.getchannel("A").filter(ImageFilter.GaussianBlur(3)))
@@ -137,7 +141,7 @@ def main() -> None:
     sprite.save(TEXTURE)
     ICON.parent.mkdir(parents=True, exist_ok=True)
     make_icon(sprite).save(ICON)
-    print(f"wrote {TEXTURE}")
+    print(f"wrote {TEXTURE} ({sprite.width}x{sprite.height})")
     print(f"wrote {ICON}")
 
 
