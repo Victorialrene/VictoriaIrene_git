@@ -81,13 +81,6 @@
 | `make_textures.py` | 从 VanillaBackport 的下界合金长矛贴图生成灰色重矛贴图与图标（Pillow） |
 | `README.md` | 两种构建方式、classpath 生成方式与踩坑说明 |
 
-## 本机依赖目录
-
-| 路径 | 说明 |
-| --- | --- |
-| `libs/README.md` | 说明把 VanillaBackport jar 放在这里用于编译 |
-| `libs/VanillaBackport-neoforge-1.2.21.1-1.2.2.jar` | **仅本机编译用，不随源码包分发**（第三方模组，版权归其作者） |
-
 ## 不包含的中间产物
 
 以下目录是构建缓存，不属于源码，也不在源码包内：
