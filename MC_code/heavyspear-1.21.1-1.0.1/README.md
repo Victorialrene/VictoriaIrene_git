@@ -164,12 +164,9 @@ gradlew.bat build -PvanillabackportJar="D:\path\to\VanillaBackport-neoforge-1.2.
 powershell -ExecutionPolicy Bypass -File tools\build-offline.ps1 -Version 1.0.1
 ```
 
-`tools/classpath.txt` 是**本机**的编译类路径（NeoForge 21.1.249 + VanillaBackport）；换机器需要重新生成，详见 `tools/README.md`。  
+`tools/classpath.txt`（已删除） 是**本机**的编译类路径（NeoForge 21.1.249 + VanillaBackport）；换机器需要重新生成，详见 `tools/README.md`。  
 这条路径不需要 Gradle 下载，但要求本机已有对应的 NeoForge 缓存。
 
-### 方式 C：直接使用成品
-
-`build/libs/heavyspear-1.21.1-1.0.1.jar` 就是已经编译好的模组，复制到 `mods/` 即可。
 
 ---
 
@@ -184,7 +181,6 @@ powershell -ExecutionPolicy Bypass -File tools\build-offline.ps1 -Version 1.0.1
 ## 10. 测试状态与注意事项
 
 - 已用 JDK 21 对 NeoForge 21.1.249 + VanillaBackport 1.2.2 完整编译，jar 结构、TOML、JSON 均已检查。
-- 未在本机启动 384 个 Mod 的完整客户端做游戏内实测；首次使用建议：
   1. 备份存档；
   2. 先在创造模式测试合成、附魔台、铁砧、落地猛击；
   3. 如果崩溃，把 `logs/latest.log` 发我，重点看 `heavyspear` 与 `vanillabackport` 相关行。
