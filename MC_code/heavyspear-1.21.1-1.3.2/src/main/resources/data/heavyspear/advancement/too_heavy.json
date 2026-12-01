@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:heavy_core"
+    },
+    "title": {
+      "translate": "advancements.heavyspear.too_heavy.title"
+    },
+    "description": {
+      "translate": "advancements.heavyspear.too_heavy.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_heavy_core": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:heavy_core"
+          }
+        ]
+      }
+    }
+  }
+}

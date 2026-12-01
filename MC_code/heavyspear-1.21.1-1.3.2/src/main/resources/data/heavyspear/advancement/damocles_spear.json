@@ -1,0 +1,44 @@
+{
+  "parent": "heavyspear:too_heavy",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "heavyspear:heavy_spear"
+    },
+    "title": {
+      "translate": "advancements.heavyspear.damocles_spear.title"
+    },
+    "description": {
+      "translate": "advancements.heavyspear.damocles_spear.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "deal_fifty_hearts": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "mainhand": {
+                  "items": "heavyspear:heavy_spear"
+                }
+              }
+            }
+          }
+        ],
+        "damage": {
+          "dealt": {
+            "min": 100.0
+          }
+        }
+      }
+    }
+  }
+}

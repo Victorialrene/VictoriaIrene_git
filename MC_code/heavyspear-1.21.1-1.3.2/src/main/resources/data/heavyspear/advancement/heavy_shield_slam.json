@@ -1,0 +1,24 @@
+{
+  "parent": "heavyspear:too_heavy",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "heavyspear:heavy_shield"
+    },
+    "title": {
+      "translate": "advancements.heavyspear.heavy_shield_slam.title"
+    },
+    "description": {
+      "translate": "advancements.heavyspear.heavy_shield_slam.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "slam": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "item.heavyspear.heavy_spear": "重矛",
+  "item.heavyspear.heavy_spear.desc": "重锤核心配重，兼容重锤与长矛附魔。",
+  "item.heavyspear.heavy_shield": "重盾",
+  "effect.heavyspear.stun": "僵直",
+  "item.heavyspear.heavy_template": "沉重模板",
+  "item.heavyspear.heavy_template.applies_to": "下界合金长矛",
+  "item.heavyspear.heavy_template.ingredients": "沉重核心",
+  "item.heavyspear.heavy_template.upgrade": "重矛",
+  "item.heavyspear.heavy_template.base_slot_description": "放入下界合金长矛",
+  "item.heavyspear.heavy_template.additions_slot_description": "放入沉重核心",
+  "advancements.heavyspear.heavy_shield_slam.title": "泰山压顶",
+  "advancements.heavyspear.heavy_shield_slam.description": "用重盾的落地猛击命中一个生物",
+  "advancements.heavyspear.too_heavy.title": "过于沉重",
+  "advancements.heavyspear.too_heavy.description": "获得一个沉重核心",
+  "advancements.heavyspear.damocles_spear.title": "悬在头上的达摩克利斯之矛",
+  "advancements.heavyspear.damocles_spear.description": "使用重矛在一次攻击中造成 50 颗心的伤害"
+}

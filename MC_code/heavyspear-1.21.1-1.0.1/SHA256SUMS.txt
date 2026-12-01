@@ -1,1 +1,0 @@
-68c78abee772672e4b8320d1b679bb1cbbc7b49454dc965e1d4332d7c3e54e1f  build/libs/heavyspear-1.21.1-1.0.1.jar

@@ -1,0 +1,18 @@
+{
+  "item.heavyspear.heavy_spear": "Heavy Spear",
+  "item.heavyspear.heavy_spear.desc": "Heavy-core counterweight: accepts mace and spear enchantments.",
+  "item.heavyspear.heavy_shield": "Heavy Shield",
+  "effect.heavyspear.stun": "Stunned",
+  "item.heavyspear.heavy_template": "Heavy Template",
+  "item.heavyspear.heavy_template.applies_to": "Netherite Spear",
+  "item.heavyspear.heavy_template.ingredients": "Heavy Core",
+  "item.heavyspear.heavy_template.upgrade": "Heavy Spear",
+  "item.heavyspear.heavy_template.base_slot_description": "Add netherite spear",
+  "item.heavyspear.heavy_template.additions_slot_description": "Add heavy core",
+  "advancements.heavyspear.heavy_shield_slam.title": "Shield From Above",
+  "advancements.heavyspear.heavy_shield_slam.description": "Hit a creature with the Heavy Shield's landing slam",
+  "advancements.heavyspear.too_heavy.title": "Too Heavy",
+  "advancements.heavyspear.too_heavy.description": "Obtain a Heavy Core",
+  "advancements.heavyspear.damocles_spear.title": "The Spear of Damocles",
+  "advancements.heavyspear.damocles_spear.description": "Deal 50 hearts of damage with the Heavy Spear in a single hit"
+}

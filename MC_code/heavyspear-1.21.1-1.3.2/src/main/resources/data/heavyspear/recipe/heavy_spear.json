@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "heavyspear:heavy_template"
+  },
+  "base": {
+    "item": "minecraft:netherite_spear"
+  },
+  "addition": {
+    "item": "minecraft:heavy_core"
+  },
+  "result": {
+    "count": 1,
+    "id": "heavyspear:heavy_spear"
+  }
+}
