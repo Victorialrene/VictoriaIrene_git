@@ -264,8 +264,6 @@ powershell -ExecutionPolicy Bypass -File tools\build-offline.ps1 -Version 1.3.2
 
 完整清单见 [FILES.md](FILES.md)，包括所有**未打包的源码、资源、数据包、构建脚本和成品 jar**。
 
-> `libs/` 下的 VanillaBackport jar 只用于编译，**不随源码包分发**；它属于 VanillaBackport 作者，请从你的整合包/官方发布页获取。
-
 ---
 
 ## 11. 测试状态与注意事项
