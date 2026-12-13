@@ -49,6 +49,7 @@
     "item.contrail.sealed_mechanism":"密封构件",
     "item.contrail.spectral_ruby":"光灵红宝石",
     "item.contrail.polished_spectral_ruby":"磨制光灵红宝石",
+    "item.contrail.frozen_nugget":"冰冻经验颗粒",
     "item.contrail.chromatic_compound":"异彩化合物",
     "item.contrail.shadow_steel":"虚空钢",
     "item.contrail.shadow_steel_sheet":"虚空钢板",
@@ -57,5 +58,7 @@
     "item.contrail.fallen_stargaze_singularity":"堕落星空奇点",
     "item.contrail.stargaze_singularity":"星空奇点",
     "item.contrail.blaze_gold":"炽焰金",
-    "item.contrail.blaze_brass_sheet":"炽焰板"
+    "item.contrail.blaze_brass_sheet":"炽焰板",
+    "item.contrail.experience_ingot":"经验锭",
+    "item.contrail.experience_mass":"经验团"
 }

@@ -30,4 +30,6 @@ ServerEvents.recipes (event =>{
     event.remove({output:'ae2:cell_component_64k'});
     event.remove({output:'ae2:cell_component_256k'});
     event.remove({id:'neoecoae:integrated_working_station'});
+    event.remove({id:'neoecoae:crystal_matrix'});
+    event.remove({id:'neoecoae:eco_infinite_item_cell'});
 })

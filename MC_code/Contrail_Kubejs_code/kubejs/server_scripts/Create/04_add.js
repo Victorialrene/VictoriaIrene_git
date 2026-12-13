@@ -9,6 +9,7 @@ ServerEvents.recipes(event => {
     event.shapeless(Item.of('contrail:steel_nugget',9),'contrail:steel_ingot')
     event.shapeless('contrail:tin_ingot',Item.of('contrail:tin_nugget',9))
     event.shapeless(Item.of('contrail:tin_nugget',9),'contrail:tin_ingot')
+    event.shapeless('contrail:fallen_stargaze_singularity',['contrail:blaze_gold','contrail:fined_rediance','contrail:shadow_steel','contrail:mithril_ingot','contrail:experience_mass'])
     event.recipes.create.pressing(CreateItem.of('contrail:mithril_sheet',1.0),Ingredient.of('contrail:mithril_ingot'))
     event.recipes.create.pressing(CreateItem.of('contrail:bronze_sheet',1.0),Ingredient.of('contrail:bronze_ingot'))
     event.recipes.create.pressing(CreateItem.of('contrail:steel_sheet',1.0),Ingredient.of('contrail:steel_ingot'))
@@ -300,6 +301,51 @@ ServerEvents.recipes(event => {
         C:'create:brass_sheet',
         D:'minecraft:redstone_torch',
         E:'minecraft:stone'
+    })
+
+    event.shaped(Item.of('neoecoae:crystal_matrix',1),[
+        'ABA',
+        'BAB',
+        'ABA'
+    ],{
+        A:'neoecoae:crystal_ingot',
+        B:'contrail:experience_mass'
+    })
+
+    event.shaped(Item.of('contrail:spectral_ruby',1),[
+        'ABC',
+        'BCC',
+        'CCC'
+    ],{
+        A:'minecraft:amethyst_shard',
+        B:'minecraft:redstone',
+        C:'minecraft:glowstone_dust'
+    })
+
+    event.shaped(Item.of('contrail:frozen_nugget',1),[
+        'ABA',
+        'BAB',
+        'ABA'
+    ],{
+        A:'create:experience_nugget',
+        B:'minecraft:blue_ice'
+    })
+
+    event.shaped(Item.of('contrail:experience_ingot',1),[
+        'ABA',
+        'BAB',
+        'ABA'
+    ],{
+        A:'create:experience_nugget',
+        B:'contrail:frozen_nugget'
+    })
+
+    event.shaped(Item.of('contrail:experience_mass',1),[
+        'AAA',
+        'AAA',
+        'AAA'
+    ],{
+        A:'contrail:experience_ingot'
     })
 
     event.shaped(Item.of('contrail:lapis_alloy',1),[
